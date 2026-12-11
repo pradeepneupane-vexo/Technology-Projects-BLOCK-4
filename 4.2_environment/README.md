@@ -12,7 +12,7 @@ First, choose:
 ---
 
 ## 1) Executive summary (≈150 words)
-1) Executive Summary
+
 
 This report examines the environmental impacts of Equinix, a global data-centre operator, and Netflix, a major digital streaming platform. Both companies depend on large-scale digital infrastructure, which requires electricity, cooling systems and other resources.
 
